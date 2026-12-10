@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
-<ThingDefs>
+<Defs>
 
 
 	<ThingDef Name="BuildingBase" Abstract="True">
 		<category>Building</category>
-		<soundImpactDefault>BulletImpactMetal</soundImpactDefault>
+		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
 		<selectable>true</selectable>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 		<repairEffect>Repair</repairEffect>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
-		<filthLeaving>BuildingRubble</filthLeaving>
+		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
 	</ThingDef>
 
 	<ThingDef ParentName="BuildingBase">
@@ -18,8 +18,8 @@
 		<label>AutoLoader</label>
 		<thingClass>Building_Storage</thingClass>
 		<graphicData>
-			<texPath>Things/Building/AutoLoader</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
+			<texPath>Things/Building/Production/Hopper</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
 			<drawSize>(1,1)</drawSize>
 		</graphicData>
 		<altitudeLayer>Building</altitudeLayer>
@@ -31,7 +31,7 @@
 				<priority>Important</priority>
 				<filter>
 					<categories>
-						<li>Root</li>
+						<li>MortarShells</li>
 					</categories>
 				</filter>
 			</fixedStorageSettings>
@@ -39,9 +39,8 @@
 				<priority>Important</priority>
 				<filter>
 					<categories>
+						<li>MortarShells</li>
 					</categories>
-					<exceptedThingDefs>
-					</exceptedThingDefs>
 				</filter>
 			</defaultStorageSettings>
 		</building>
@@ -54,20 +53,23 @@
 			<MaxHitPoints>100</MaxHitPoints>
 			<Flammability>1.0</Flammability>
 		</statBases>
-		<description>Holds resources for use by machines.</description>
+		<description>Provides a convienent place to hold Mortar shells ready for loading.</description>
 		<costList>
 			<Steel>15</Steel>
 		</costList>
 		<tickerType>Never</tickerType>
 		<rotatable>true</rotatable>
 		<neverMultiSelect>true</neverMultiSelect>
-		<designationCategory>Production</designationCategory>
+		<designationCategory>Security</designationCategory>
 		<staticSunShadowHeight>0.3</staticSunShadowHeight>
-    <surfaceType>Item</surfaceType>
+		<surfaceType>Item</surfaceType>
 		<placeWorkers>
 			<li>PlaceWorker_NextToHopperAccepter</li>
 		</placeWorkers>
-		<constructEffect>ConstructMetal</constructEffect>
+		<constructEffect>ConstructMetal</constructEffect>		
+		<researchPrerequisites>
+		  <li>Mortars</li>
+		</researchPrerequisites>
 	</ThingDef>
 
-</ThingDefs>
+</Defs>
