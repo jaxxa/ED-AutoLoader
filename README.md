@@ -10,3 +10,7 @@ Aditional details can be fount in About.xml
 
 02.00.00
 *Alpha 14 Update
+
+2026-12-10
+ * Update for 1.7
+ * Changed how it works to mostly jsut be a custom Hopper
