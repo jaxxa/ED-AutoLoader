@@ -60,13 +60,16 @@
 		<tickerType>Never</tickerType>
 		<rotatable>true</rotatable>
 		<neverMultiSelect>true</neverMultiSelect>
-		<designationCategory>Production</designationCategory>
+		<designationCategory>Security</designationCategory>
 		<staticSunShadowHeight>0.3</staticSunShadowHeight>
-    <surfaceType>Item</surfaceType>
+		<surfaceType>Item</surfaceType>
 		<placeWorkers>
 			<li>PlaceWorker_NextToHopperAccepter</li>
 		</placeWorkers>
-		<constructEffect>ConstructMetal</constructEffect>
+		<constructEffect>ConstructMetal</constructEffect>		
+		<researchPrerequisites>
+		  <li>Mortars</li>
+		</researchPrerequisites>
 	</ThingDef>
 
 </Defs>
